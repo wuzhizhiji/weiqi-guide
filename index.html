@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>素石 · 围棋研习 — 零基础交互教学、策略演习与快速复盘</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111214'/%3E%3Ccircle cx='14' cy='14' r='8' fill='%231e2024' stroke='%23CCA469' stroke-width='1.2'/%3E%3Ccircle cx='20' cy='20' r='7' fill='%23ECE7DE'/%3E%3C/svg%3E" />
+  <meta name="description" content="100% 本地离线运行的暗夜静心禅意风围棋学习小程序：交互式核心课程、策略剧本与自由人机演习、记录思考原因与手法的快速复盘、分级死活闯关错题本与个人盲区画像。" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <h1 class="brand-title">素石 · 围棋研习</h1>
+          <div class="brand-sub">学理 · 演习 · 记思 · 复盘</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" id="mainNav" aria-label="主功能导航">
+        <button class="nav-tab active" data-tab="learn">
+          <span>核心课程</span>
+          <span class="nav-badge" id="badgeLearn">0/12</span>
+        </button>
+        <button class="nav-tab" data-tab="practice">
+          <span>策略演习</span>
+        </button>
+        <button class="nav-tab" data-tab="review">
+          <span>快速复盘</span>
+          <span class="nav-badge" id="badgeReview">1</span>
+        </button>
+        <button class="nav-tab" data-tab="puzzle">
+          <span>死活闯关</span>
+          <span class="nav-badge" id="badgePuzzle">0/20</span>
+        </button>
+        <button class="nav-tab" data-tab="profile">
+          <span>成长画像</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main" id="appMain">
+    <div style="padding:40px;text-align:center;color:var(--text-secondary);">正在初始化棋盘引擎…</div>
+  </main>
+
+  <div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
